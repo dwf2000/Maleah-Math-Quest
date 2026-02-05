@@ -886,7 +886,7 @@ const QuizChallenge = () => {
           <text x="135" y="115" textAnchor="middle" fill="#3c096c" fontSize="12" fontWeight="bold">12 feet</text>
         </svg>
       ),
-      answer: 102.375,
+      answer: 32.13,
       unit: "ft²",
       tolerance: 1,
       hint: "Span = 4 × radius (2 quarter circles + 2 squares, each with side = radius). Then area = 2 squares + 2 quarter circles!",
@@ -895,16 +895,7 @@ const QuizChallenge = () => {
         "So r = 12 ÷ 4 = 3 feet",
         "Area of 2 squares = 2 × r² = 2 × 9 = 18 ft²",
         "Area of 2 quarter circles = 2 × ¼ × π × r² = ½ × 3.14 × 9 = 14.13 ft²",
-        "Wait, let me recalculate...",
-        "Actually: 2 quarter circles = ½ circle, so area = ½ × 3.14 × 9 = 14.13 ft²",
-        "Total = 18 + 14.13 = 32.13 ft²",
-        "Hmm, but that seems small. Let me check the span again...",
-        "If each square has side = 2r (to fit the quarter circles)...",
-        "Actually re-reading: span = 2r + 2r + 2r + 2r = 8r? No...",
-        "Looking at diagram: span = r + 2r + 2r + r = 6r?",
-        "Let me try: if r = 3, span = 3 + 6 + 6 + 3 = 18 (too big)",
-        "If squares have side = r: span = r + r + r + r = 4r = 12, so r = 3",
-        "Area = 2 × (3)² + 2 × ¼ × π × 9 = 18 + 14.13 = 32.13 ft²"
+        "Total = 18 + 14.13 = 32.13 ft²"
       ]
     },
     {
